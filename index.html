@@ -4,32 +4,41 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PremiumPuzzle – Mobile Games</title>
-<meta name="description" content="PremiumPuzzle makes casual mobile games: Multi Games (puzzle and arcade collection) and Multi Party Games (party games for friends).">
+<meta name="description" content="PremiumPuzzle makes casual mobile games: Multi Games (a collection of 13 puzzle and arcade games) and Multi Party Games (party games for friends).">
 <meta name="theme-color" content="#0b1118">
 <meta property="og:title" content="PremiumPuzzle – Mobile Games">
 <meta property="og:description" content="Casual Android games: puzzles to relax with and party games to share.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="img/party-1.jpg">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="he" href="index-he.html">
+<link rel="alternate" hreflang="x-default" href="index.html">
+<script src="lang.js"></script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <header class="topbar">
   <div class="wrap">
-    <a class="brand" href="#top">Premium<span>Puzzle</span></a>
-    <nav>
+    <a class="brand" href="#main">Premium<span>Puzzle</span></a>
+    <div class="topright">
+    <nav aria-label="Main">
       <a href="#multi-games">Multi Games</a>
       <a href="#party-games">Party Games</a>
       <a href="privacy.html">Privacy</a>
+      <a href="accessibility.html">Accessibility</a>
       <a href="#contact">Contact</a>
     </nav>
+    <a class="lang-btn" href="index-he.html" lang="he" hreflang="he" data-set-lang="he" title="עברית (Hebrew)" aria-label="Switch to Hebrew"><span aria-hidden="true">🌐</span> HE</a>
+    </div>
   </div>
 </header>
 
-<main id="top">
+<main id="main" tabindex="-1">
 <div class="hero">
   <div class="wrap">
-    <span class="eyebrow">📱 Casual games for Android</span>
+    <span class="eyebrow"><span aria-hidden="true">📱</span> Casual games for Android</span>
     <h1>Puzzles to relax with.<br><em>Party games to share.</em></h1>
     <p class="lead">Polished, offline-friendly games with no accounts and no setup. Pick one up, play for a few minutes, pass the phone around.</p>
     <div class="cta">
@@ -37,7 +46,7 @@
       <a class="btn" href="#party-games">Explore Party Games</a>
     </div>
     <div class="stats">
-      <div><b>11</b>puzzle &amp; arcade games</div>
+      <div><b>13</b>puzzle &amp; arcade games</div>
       <div><b>4</b>party games</div>
       <div><b>10</b>languages</div>
       <div><b>0</b>accounts needed</div>
@@ -45,20 +54,29 @@
   </div>
 </div>
 
-<section id="multi-games">
+<section id="multi-games" aria-labelledby="mg-title">
   <div class="wrap">
     <div class="section-head">
       <span class="kicker">Puzzle &amp; arcade collection</span>
-      <h2>Multi Games</h2>
+      <h2 id="mg-title">Multi Games</h2>
       <p>A collection of relaxing, polished games in one app. Pick a game from the carousel and play offline, any time.</p>
     </div>
     <div class="grid">
-      <div class="card"><div class="ico">🧩</div><h3>Sudoku</h3><p>Generated unique-solution puzzles from Easy to Nightmare, with teaching hints, notes, unlimited undo/redo, a daily challenge and statistics.</p></div>
-      <div class="card"><div class="ico">🃏</div><h3>Classic favourites</h3><p>Solitaire, 2048, 2048 Shooter, Water Sort and Space Pinball.</p></div>
-      <div class="card"><div class="ico">🎯</div><h3>Fresh arcade puzzles</h3><p>Jam Escape, Arrow Puzzle, Hexa Monster, Chroma Hop and Color Shooter.</p></div>
-      <div class="card"><div class="ico">🌗</div><h3>Made for you</h3><p>Light and dark themes, with your progress saved right on your device.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🧩</div><h3>Sudoku</h3><p>Generated unique-solution puzzles from Easy to Nightmare, with teaching hints, notes, unlimited undo/redo, a daily challenge and statistics.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🃏</div><h3>Classic favourites</h3><p>Solitaire, 2048, 2048 Shooter, Water Sort and Space Pinball.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🎯</div><h3>Fresh arcade puzzles</h3><p>Jam Escape, Arrow Puzzle, Hexa Monster, Chroma Hop and Color Shooter.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">💎</div><h3>New: Gleam Isles &amp; Block Puzzle</h3><p>Gleam Isles is a match-3 adventure with 1,300 levels across 13 worlds, daily challenges and boosters. Block Puzzle brings 300 solver-verified levels. Every campaign game now has a redesigned world map with painted landscapes, glossy level medals and star ratings.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🌗</div><h3>Made for you</h3><p>Light and dark themes, 10 languages, and your progress saved right on your device.</p></div>
     </div>
-    <div class="shots">
+    <div class="shots" role="region" aria-label="Multi Games screenshots" tabindex="0">
+      <figure><img src="img/gleam-play.jpg" alt="Gleam Isles level 5: glossy cut gems with mossy boulders in the corners and six booster buttons along the bottom" loading="lazy"><figcaption>Gleam Isles</figcaption></figure>
+      <figure><img src="img/gleam-match.jpg" alt="Gleam Isles: three yellow gems clear in a match with a spray of sparkles" loading="lazy"><figcaption>Gleam Isles – matches</figcaption></figure>
+      <figure><img src="img/gleam-daily.jpg" alt="Gleam Isles daily challenge board with relics to collect and a goal for purple gems" loading="lazy"><figcaption>Gleam Isles – daily challenge</figcaption></figure>
+      <figure><img src="img/gleam-map.jpg" alt="Gleam Isles world map: a glowing golden trail over turquoise water and sandy islands, with glossy level medals, star ratings and a PLAY bubble on level 5" loading="lazy"><figcaption>Gleam Isles – world map</figcaption></figure>
+      <figure><img src="img/map-block.jpg" alt="Block Puzzle world map: a trail of locked level medals over a purple crystal cave, with the Crystal Caves ribbon and a PLAY button" loading="lazy"><figcaption>Block Puzzle – world map</figcaption></figure>
+      <figure><img src="img/map-colorshooter.jpg" alt="Color Shooter world map: a trail of level medals through pastel clouds, with the Candy Meadow ribbon" loading="lazy"><figcaption>Color Shooter – world map</figcaption></figure>
+      <figure><img src="img/map-hexa.jpg" alt="Hexa Monster world map: a stone trail through a violet crypt cave, with the Crypt Cave ribbon" loading="lazy"><figcaption>Hexa Monster – world map</figcaption></figure>
+      <figure><img src="img/map-water.jpg" alt="Water Sort world map: a sandy trail across a turquoise lagoon with palm islands, with the Crystal Cove ribbon" loading="lazy"><figcaption>Water Sort – world map</figcaption></figure>
       <figure><img src="img/mg-sudoku.jpg" alt="Sudoku, medium difficulty" loading="lazy"><figcaption>Sudoku</figcaption></figure>
       <figure><img src="img/mg-jam.jpg" alt="Jam Escape level 1" loading="lazy"><figcaption>Jam Escape</figcaption></figure>
       <figure><img src="img/mg-2048.jpg" alt="2048 board" loading="lazy"><figcaption>2048</figcaption></figure>
@@ -75,23 +93,23 @@
   </div>
 </section>
 
-<section id="party-games" class="alt">
+<section id="party-games" class="alt" aria-labelledby="pg-title">
   <div class="wrap">
     <div class="section-head">
       <span class="kicker">Party games</span>
-      <h2>Multi Party Games</h2>
+      <h2 id="pg-title">Multi Party Games</h2>
       <p>Pull out your phone and start a party. No accounts, no setup – just friends and a few minutes.</p>
     </div>
     <div class="grid">
-      <div class="card"><div class="ico">🤯</div><h3>Heads Up Party</h3><p>Hold the phone to your forehead while friends act out the word. Tilt down for correct, tilt up to skip. Choose 10, 30, 60 or 120 second rounds and pick from many categories.</p></div>
-      <div class="card"><div class="ico">🕵️</div><h3>Find The Imposter</h3><p>Everyone gets the same secret word except one player. Pass the phone, find the imposter.</p></div>
-      <div class="card"><div class="ico">👆</div><h3>Finger Eliminator</h3><p>Everyone puts a finger on the screen and the phone picks who is out.</p></div>
-      <div class="card"><div class="ico">💣</div><h3>Don't Press the Wrong Button</h3><p>Take turns pressing buttons or cutting wires. Some are safe, some give a strike and a silly dare, and one ends the round. Placement is randomized every round.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🤯</div><h3>Heads Up Party</h3><p>Hold the phone to your forehead while friends act out the word. Tilt down for correct, tilt up to skip. Choose 10, 30, 60 or 120 second rounds and pick from many categories.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🕵️</div><h3>Find The Imposter</h3><p>Everyone gets the same secret word except one player. Pass the phone, find the imposter.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">👆</div><h3>Finger Eliminator</h3><p>Everyone puts a finger on the screen and the phone picks who is out.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">💣</div><h3>Don't Press the Wrong Button</h3><p>Take turns pressing buttons or cutting wires. Some are safe, some give a strike and a silly dare, and one ends the round. Placement is randomized every round.</p></div>
     </div>
-    <div class="chips">
-      <span class="chip">English</span><span class="chip">Español</span><span class="chip">Français</span><span class="chip">Deutsch</span><span class="chip">Italiano</span><span class="chip">Português</span><span class="chip">Русский</span><span class="chip">עברית</span><span class="chip">中文</span><span class="chip">日本語</span>
+    <div class="chips" role="group" aria-label="Supported languages">
+      <span class="chip" lang="en">English</span><span class="chip" lang="es">Español</span><span class="chip" lang="fr">Français</span><span class="chip" lang="de">Deutsch</span><span class="chip" lang="it">Italiano</span><span class="chip" lang="pt">Português</span><span class="chip" lang="ru">Русский</span><span class="chip" lang="he">עברית</span><span class="chip" lang="zh">中文</span><span class="chip" lang="ja">日本語</span>
     </div>
-    <div class="shots">
+    <div class="shots" role="region" aria-label="Multi Party Games screenshots" tabindex="0">
       <img src="img/party-5.jpg" alt="Multi Party Games game selection: Heads Up Party, Finger Eliminator, Find The Imposter, Don't Press the Wrong Button" loading="lazy">
       <img src="img/party-1.jpg" alt="Heads Up Party main menu" loading="lazy">
       <img src="img/party-2.jpg" alt="Heads Up Party category selection" loading="lazy">
@@ -109,12 +127,12 @@
   </div>
 </section>
 
-<section id="contact" class="contact">
+<section id="contact" class="contact" aria-labelledby="contact-title">
   <div class="wrap">
     <div class="contact-card">
-      <h2>Get in touch</h2>
+      <h2 id="contact-title">Get in touch</h2>
       <p>Questions, feedback or bug reports – we'd love to hear from you.</p>
-      <a class="btn primary" href="mailto:tima.innovate@gmail.com">✉️ tima.innovate@gmail.com</a>
+      <a class="btn primary" href="mailto:tima.innovate@gmail.com"><span aria-hidden="true">✉️</span> tima.innovate@gmail.com</a>
     </div>
   </div>
 </section>
@@ -122,7 +140,7 @@
 
 <footer>
   <div class="wrap">
-    <p><a href="privacy.html">Privacy Policy</a><a href="#contact">Contact</a></p>
+    <nav aria-label="Footer"><p><a href="privacy.html">Privacy Policy</a><a href="accessibility.html">Accessibility statement</a><a href="#contact">Contact</a></p></nav>
     <p>&copy; 2026 PremiumPuzzle. All rights reserved. Google Play is a trademark of Google LLC.</p>
   </div>
 </footer>
@@ -141,5 +159,6 @@ document.querySelectorAll('.shots').forEach(function (el) {
   }, { passive: false });
 });
 </script>
+<script src="a11y.js"></script>
 </body>
 </html>
